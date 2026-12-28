@@ -410,6 +410,9 @@ https://bitbucket.org/pgularski/terminator-plugins
   - show_titlebar: Menu item to show/hide the titlebar.
   - searchplugin: Yup, another Googler.
 
+https://github.com/jhotadhari/terminator-link-target
+  - LinkTarget: Show the target of a hyperlink (OSC 8) while the mouse is over it
+
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Logging / Dump
